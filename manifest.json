@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "com.otzaria.focus-rect",
+  "name": "סרגל פוקוס",
+  "version": "1.0.2",
+  "description": "סרגל פוקוס שקוף שעוזר להתמקד בשורה הנקראת, בספרי טקסט וב-PDF.",
+  "author": "lodbig",
+  "entrypoint": "index.html",
+  "minAppVersion": "0.9.98",
+  "sdkVersion": "1.x",
+  "stability": "beta",
+  "permissions": [
+    "library.books.read",
+    "library.content.read",
+    "reader.open",
+    "fs.user_files.read",
+    "app.startup_contributions",
+    "reader.toolbar",
+    "events.subscribe:theme.changed"
+  ],
+  "network": {
+    "enabled": false,
+    "allowlist": []
+  },
+  "contributes": {
+    "toolTab": {
+      "order": 300,
+      "defaultPinned": true,
+      "iconName": "my_location_24_regular"
+    },
+    "startup": {
+      "toolbarItems": [
+        {
+          "id": "focus-open",
+          "title": "פתח ב'סרגל פוקוס'",
+          "icon": "my_location_24_regular",
+          "contexts": [
+            "reader-text",
+            "reader-pdf"
+          ],
+          "openPlugin": true
+        }
+      ]
+    }
+  }
+}
